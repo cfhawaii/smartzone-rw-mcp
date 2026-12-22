@@ -1,0 +1,13 @@
+[project]
+name = "smartzone-rw"
+version = "0.1.0"
+description = "Read and write MCP server for a Ruckus Virtual SmartZone controller"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=2.4.0",
+]
+
+[tool.uv]
+package = false
