@@ -26,9 +26,9 @@ This is an unofficial project. It is not affiliated with or supported by Ruckus 
 
 On Virtual SmartZone High Scale 7.2.0 (public API v14_0):
 
-- **On a real controller:** the lookups, the previews of all three change tools, and changing a
-  port name on an ICX7150.
-- **Only against a simulated controller:** the other port settings, WLAN changes and AP reboots.
+- **On a real controller:** the lookups, the previews of all three change tools, rebooting an
+  R770 AP, and changing a port name on an ICX7150 switch.
+- **Only against a simulated controller:** the other port settings and all WLAN changes.
 
 ## Requirements
 
